@@ -58,6 +58,14 @@ I enjoy understanding how things work, solving programming problems, and turning
 
 ## 🚀 Featured Projects
 
+### 🏋️ Gym Management System
+
+A web-based gym management application for managing members, tracking memberships, recording attendance, handling renewals, and providing QR-based member check-in.
+
+**Built with:** HTML · CSS · JavaScript · Supabase
+
+---
+
 ### 💰 Expense Tracker
 
 A web-based expense management application for adding, editing, deleting, and organizing personal expenses.
